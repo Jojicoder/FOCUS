@@ -1,5 +1,4 @@
 # FOCUS
-
 FOCUS is an iOS Pomodoro timer app built with SwiftUI.
 
 Unlike a regular Pomodoro timer, FOCUS uses the physical action of placing the iPhone face down to start a focus session. This helps users stay away from their phone and reduce distractions while studying or working.
